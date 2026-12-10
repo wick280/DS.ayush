@@ -4,7 +4,7 @@
 //to support dynamic insertion and deletion.Each patient should be assigned a unique patient 
 //ID and the system should provide functionality to search for a patient by their ID and update
 //ID ,enabling quick retrivel of patient information using a hash tabl.If multiple Patient IDs 
-//map to the same hash value, the system should handle collisions using chaining or open addressing with linked lists.
+//map to the same hash value, the system should handle collisions using chaining or open addressing with linked lists
 #include <iostream>
 #include<string>
 #include<limits>
